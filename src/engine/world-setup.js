@@ -7,7 +7,7 @@
  *
  * REORDERED FLIGHT MANIFEST (Projects above Music):
  * 1. 創生 The Genesis      (#station-genesis  — Hero Torii Gate & Shimmering ⇱ Emblem)
- * 2. 工房 Project Forge    (#station-projects — Dynamic 3D Repository Gallery & 24h Cron)
+ * 2. 工房 Project Forge    (#station-projects — 3D Repository Gallery)
  * 3. 海向 Umimukō Music    (#station-flagship — Flagship Desktop Audio Application)
  * 4. 音韻 Sound Sanctuary  (#station-sound    — Umimukō Spotify Cyber-Cassette Player)
  * 5. 終章 Terminal Finale  (#station-terminal — Hanko Wax Seal, Bio, Social Altar)
@@ -45,7 +45,7 @@ export const STATIONS = [
     label: '2: 工房 Project Forge',
     eyebrow: '02 // 工房 — Project Forge',
     title: '工房 Project Forge',
-    body: 'Dynamic 3D gallery of open-source engineering. Repositories automatically ingested every 24 hours directly from real-Phraser GitHub sanctum.',
+    body: 'Curated 3D gallery of open-source engineering from the real-Phraser GitHub sanctum.',
     accent: '#75c8e8',
     scroll: 1.4,
     linger: 0.5,
@@ -54,7 +54,7 @@ export const STATIONS = [
     clip: 'assets/vid/forge.mp4',
     clipMobile: 'assets/vid/forge-m.mp4',
     domSelector: '#station-projects',
-    tags: ['GitHub Actions', '24h Cron Sync', 'Dynamic Docs', 'Open Source'],
+    tags: ['Open Source', 'Creative Engineering', 'Showcase', 'Archive'],
     cta: {
       primary: { label: 'Explore Repositories', href: '#station-projects' },
       secondary: { label: 'GitHub Sanctum', href: 'https://github.com/real-Phraser' },

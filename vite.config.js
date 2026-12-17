@@ -7,8 +7,8 @@ export default defineConfig({
     outDir: 'dist',
     assetsDir: 'assets',
     sourcemap: true,
-    // Preserve any files populated by scripts/sync-repos.mjs in dist/
-    emptyOutDir: false,
+    // Clean dist/ before each build
+    emptyOutDir: true,
   },
   server: {
     port: 3000,
